@@ -1,0 +1,49 @@
+Name: Ophia L. Nguyen
+Address: 88 Lincoln Avenue, Boston, MA 02118, USA
+Date of Birth: May 14, 1994
+Phone: +1 (617) 555-9123
+Email: sophia.nguyen.dev@gmail.com
+
+LinkedIn: linkedin.com/in/sophialnguyen
+GitHub: github.com/sophialnguyen
+
+Career Objective
+Full-stack developer with 4 years of experience in React, Node.js, and cloud-based applications. Passionate about creating responsive web apps and optimizing user experience.
+
+Academic Background
+Bachelor of Science in Computer Science
+Boston University, Boston, MA
+2012 – 2016
+Graduated Magna Cum Laude
+
+Professional Experience
+Full-Stack Developer – HubSpot, Cambridge, MA (2020–Present)
+
+Built React-based dashboards integrated with Node.js backend services.
+
+Optimized frontend performance, improving page load speed by 35%.
+
+Collaborated with UX designers to enhance accessibility.
+
+Frontend Developer – Wayfair, Boston, MA (2016–2020)
+
+Developed and maintained e-commerce web applications using JavaScript and React.
+
+Implemented automated testing with Jest and Cypress.
+
+Technical Skills
+Languages: JavaScript (React/Node.js), Python, SQL
+Frameworks: React, Node.js, Express, Flask
+DevOps Tools: Docker, GitHub Actions
+Databases: PostgreSQL, MongoDB
+Cloud: AWS, GCP
+
+Soft Skills
+Communication, collaboration, problem-solving, adaptability
+
+Seminars & Training
+“React Advanced Patterns” – ReactConf 2021
+“Node.js Performance Optimization” – Udemy Course, 2020
+
+References
+Available upon request

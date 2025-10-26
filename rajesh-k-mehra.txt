@@ -1,0 +1,79 @@
+Personal Information
+Name: Rajesh K. Mehra
+Address: 1527 Oakridge Street, San Jose, CA 95128, USA
+Date of Birth: February 23, 1994
+Phone: +1 (408) 625‑3479
+Email: rajesh.mehra.code@gmail.com
+LinkedIn: linkedin.com/in/rajeshkmehra
+GitHub: github.com/rkmehra94
+
+Career Objective
+Dedicated and results-oriented software engineer with over 7 years of experience designing and optimizing web and cloud-based solutions. Skilled in full-stack development, system design, and DevOps automation. Strives to build scalable, maintainable systems and contribute to innovative, high-impact software projects.
+
+Academic Background
+
+Master of Technology in Computer Science, Indian Institute of Technology (IIT) Bombay, India (2015 – 2017)
+Thesis: Performance Optimization in Distributed Event-Driven Systems.
+
+Bachelor of Engineering in Information Technology, Savitribai Phule Pune University, India (2011 – 2015)
+Graduated with Distinction.
+
+Professional Experience
+
+Senior Software Engineer
+Salesforce, San Francisco, CA
+April 2021 – Present
+
+Designed and deployed cloud microservices using Java (Spring Boot) and Node.js to support CRM integrations.
+
+Led a team of five engineers to refactor legacy code, improving overall system performance by 30%.
+
+Implemented enhanced data protection features in API endpoints, ensuring full GDPR compliance.
+
+Collaborated cross-functionally to automate CI/CD processes using GitHub Actions and Docker.
+
+Software Engineer
+Adobe Systems, San Jose, CA
+August 2017 – March 2021
+
+Built and maintained core service modules for Adobe Creative Cloud platform using Python and REST APIs.
+
+Reduced production incidents by 22% through proactive monitoring and error handling improvements.
+
+Worked with Kubernetes and Terraform to manage deployments and infrastructure scaling.
+
+Partnered with product teams to develop robust reporting tools using React and GraphQL.
+
+Technical Skills
+Languages: Java, Python, JavaScript, C#, SQL
+Frameworks: Spring Boot, React, Node.js, Flask, Express.js
+Databases: MySQL, MongoDB, Redis, PostgreSQL
+DevOps Tools: Docker, Jenkins, Terraform, Kubernetes, Git
+Cloud Platforms: AWS, Azure, GCP
+Concepts: RESTful APIs, Microservices, Distributed Systems, OOP, CI/CD Pipelines
+
+Soft Skills
+Analytical Thinking, Teamwork, Communication, Mentorship, Adaptability, Leadership, Problem-Solving
+
+Seminars & Training
+
+Google Cloud Architect Training – 2024
+
+Advanced JavaScript & Frontend Architecture Workshop – 2023
+
+AWS Developer Certification Course – 2022
+
+Agile Software Development Bootcamp – 2020
+
+Git and Version Control Best Practices (Salesforce Internal) – 2019
+
+Awards & Recognitions
+
+Received “Top Innovator of the Year” award at Adobe (2019).
+
+Ranked among the “Top 10 Contributors” in Salesforce’s internal open-source program (2023).
+
+Published technical article on “Optimizing Kubernetes Workload Autoscaling” in IEEE Internet Computing Journal (2021).
+
+References
+Available upon request.

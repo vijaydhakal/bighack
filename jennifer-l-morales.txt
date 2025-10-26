@@ -1,0 +1,59 @@
+Personal Information
+Name: Jennifer L. Morales
+Address: 228 Elm Street, Denver, CO 80220, USA
+Date of Birth: August 9, 1990
+Phone: +1 (720) 565-9342
+Email: j.morales.dev@gmail.com
+LinkedIn: linkedin.com/in/jennifermorales
+GitHub: github.com/jlmorales
+
+Career Objective
+Innovative and detail-oriented software engineer with 7 years of experience building web and mobile solutions. Skilled in backend systems, cloud infrastructure, and cross-functional teamwork with a focus on quality and scalability.
+
+Academic Background
+
+Master of Computer Science, Stanford University (2014 – 2016)
+Thesis: Scalable Data Pipelines for Real-Time Analytics
+
+Bachelor of Computer Engineering, University of Colorado Boulder (2010 – 2014)
+Graduated Magna Cum Laude
+
+Professional Experience
+Senior Software Engineer, Airbnb Inc., Denver, CO (Jan 2020 – Present)
+
+Led migration from monolith to microservices using Python and Kubernetes.
+
+Developed scalable booking analytics APIs reducing response latency by 35%.
+
+Mentored junior engineers and improved CI/CD pipeline efficiency.
+
+Software Engineer, Dropbox Inc., San Francisco, CA (Jul 2016 – Dec 2019)
+
+Designed backend file sync logic in Go and Python.
+
+Improved caching mechanisms to reduce server load by 25%.
+
+Contributed to front-end integration with React and TypeScript.
+
+Technical Skills
+Languages: Python, Go, JavaScript, TypeScript, SQL
+Frameworks: Django, Flask, React, Node.js
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Docker, Jenkins, Kubernetes, Git, AWS, GCP
+Concepts: REST APIs, Microservices, CI/CD, Agile Development
+
+Soft Skills
+Analytical thinking, Communication, Empathy, Leadership, Adaptability, Problem-solving
+
+Seminars and Training
+
+Cloud Native Architecture Summit – 2023
+
+Advanced Python Programming (Udemy) – 2022
+
+AWS Certified Solutions Architect Training – 2021
+
+Continuous Delivery with Jenkins Workshop – 2020
+
+References
+Available upon request.

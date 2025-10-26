@@ -1,0 +1,58 @@
+Personal Information
+Name: Michael T. Hayes
+Address: 2103 Redwood Drive, Seattle, WA 98101, USA
+Date of Birth: November 9, 1990
+Phone: +1 (206) 555-7843
+Email: michael.hayes.dev@gmail.com
+
+LinkedIn: linkedin.com/in/michaelt-hayes
+GitHub: github.com/mthayes
+
+Career Objective
+Backend engineer with 7 years of experience building scalable microservices and APIs. Skilled in Java, Python, and cloud infrastructure. Focused on building performant, secure, and maintainable systems.
+
+Academic Background
+Master of Science in Software Engineering
+University of Washington, Seattle, WA
+2012 – 2014
+Thesis: “High-Performance Distributed Messaging Systems”
+
+Bachelor of Science in Computer Science
+University of Illinois, Urbana-Champaign, IL
+2008 – 2012
+Graduated Cum Laude
+
+Professional Experience
+Senior Backend Engineer – Amazon, Seattle, WA (2018–Present)
+
+Developed high-throughput microservices for AWS retail platform.
+
+Reduced latency by 25% through caching and database optimization.
+
+Mentored junior engineers and conducted code reviews.
+
+Software Engineer – Salesforce, San Francisco, CA (2014–2018)
+
+Built REST APIs in Java/Spring Boot for CRM platform.
+
+Integrated third-party services and implemented secure authentication.
+
+Developed unit and integration tests to improve code quality.
+
+Technical Skills
+Languages: Java, Python, Go, SQL
+Frameworks: Spring Boot, Flask, Django
+DevOps Tools: Docker, Kubernetes, Jenkins, Terraform
+Databases: PostgreSQL, MySQL, Redis
+Cloud: AWS, GCP
+Other: REST APIs, CI/CD, Microservices
+
+Soft Skills
+Problem-solving, leadership, communication, mentorship
+
+Seminars & Training
+“Cloud Architecture Best Practices” – AWS Training, 2019
+“Advanced Java Design Patterns” – Oracle Workshop, 2017
+
+References
+Available upon request

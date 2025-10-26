@@ -1,0 +1,97 @@
+Personal Information
+
+Name: Daniel K. Reeves
+
+Address: 1428 Foxwell Lane, Cambridge, MA 02139, USA
+
+Date of Birth: March 15, 1993
+
+Phone: +1 (617) 482-9476
+
+Email: daniel.reeves.dev@gmail.com
+
+LinkedIn: linkedin.com/in/danielkreeves
+
+GitHub: github.com/dk-reeves
+
+Career Objective
+
+Motivated software engineer with over 6 years of experience in backend and full-stack development, specializing in scalable web applications, microservices, and cloud-based infrastructure. Passionate about building efficient systems and mentoring teams through modern engineering practices.
+
+Academic Background
+
+Master of Science in Computer Science
+Massachusetts Institute of Technology (MIT), Cambridge, MA
+2015 – 2017
+Thesis: “Optimizing Distributed Caching Strategies for Web Applications”
+
+Bachelor of Engineering in Computer Science
+University of Michigan, Ann Arbor, MI
+2011 – 2015
+Graduated Cum Laude
+
+Professional Experience
+
+Senior Software Engineer
+Google LLC – Cambridge, MA
+June 2021 – Present
+
+Designed and implemented RESTful and gRPC microservices in Go and Python for Google Cloud Platform (GCP).
+
+Reduced average API response time by 28% through caching layer optimization.
+
+Mentored 5 junior developers and led code reviews to enforce clean architecture principles.
+
+Contributed to internal DevOps automation with Jenkins and Kubernetes.
+
+Software Engineer
+Atlassian Corporation – Austin, TX
+July 2017 – May 2021
+
+Developed and supported core Jira features using Java (Spring Boot) and React.
+
+Migrated legacy monolith modules to microservice architecture.
+
+Implemented automated testing framework that decreased production bugs by 35%.
+
+Collaborated with UI/UX teams to improve frontend performance and accessibility compliance.
+
+Technical Skills
+
+Languages: Python, Java, Go, JavaScript (React), SQL
+
+Frameworks: Spring Boot, Flask, Node.js, Django
+
+DevOps Tools: Docker, Kubernetes, Jenkins, Terraform, GitHub Actions
+
+Databases: PostgreSQL, MongoDB, Redis, BigQuery
+
+Cloud: AWS, GCP
+
+Other: REST APIs, gRPC, Agile/Scrum, CI/CD, Unit Testing, Microservices Architecture
+
+Soft Skills
+
+Analytical problem-solving
+
+Effective communication and collaboration
+
+Adaptability to new technologies
+
+Leadership and mentoring
+
+Strong debugging mindset
+
+Seminars & Training
+
+“Distributed Systems Design” – MIT Professional Education, 2020
+
+“Advanced Kubernetes Management” – Google Cloud Training, 2021
+
+“Clean Code Practices and Refactoring” – Atlassian Internal Workshop, 2019
+
+Attended PyCon US 2022 and AWS re:Invent 2023
+
+References
+
+Available upon request.

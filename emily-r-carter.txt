@@ -1,0 +1,97 @@
+Personal Information
+
+Name: Emily R. Carter
+
+Address: 57 Willow Street, Palo Alto, CA 94301, USA
+
+Date of Birth: August 22, 1992
+
+Phone: +1 (650) 555-2947
+
+Email: emily.carter.dev@gmail.com
+
+LinkedIn: linkedin.com/in/emilyrcarter
+
+GitHub: github.com/emilyr-carter
+
+Career Objective
+
+Results-driven software engineer with 5+ years of experience in full-stack development and cloud-native applications. Adept at designing scalable systems, optimizing backend performance, and delivering high-quality software through Agile methodologies. Passionate about clean code, automation, and mentoring junior developers.
+
+Academic Background
+
+Master of Science in Computer Science
+Stanford University, Stanford, CA
+2014 – 2016
+Thesis: “Efficient Data Pipeline Architectures for Real-Time Analytics”
+
+Bachelor of Science in Computer Science
+University of California, Berkeley, CA
+2010 – 2014
+Graduated Magna Cum Laude
+
+Professional Experience
+
+Software Engineer
+Facebook (Meta) – Menlo Park, CA
+May 2020 – Present
+
+Developed scalable backend services using Python, Java, and GraphQL for Meta’s messaging platforms.
+
+Improved API response times by 32% by optimizing database queries and caching strategies.
+
+Led a team of 3 developers in migrating legacy services to microservice architecture with Docker and Kubernetes.
+
+Introduced automated testing pipelines using GitHub Actions, reducing production defects by 27%.
+
+Software Engineer
+Dropbox Inc. – San Francisco, CA
+July 2016 – April 2020
+
+Designed RESTful APIs in Python (Flask/Django) to support cloud storage and collaboration features.
+
+Implemented frontend components in React and TypeScript to enhance UX and reduce load times.
+
+Built monitoring and alerting systems for infrastructure, improving incident response times by 40%.
+
+Collaborated with cross-functional teams on feature development, code reviews, and sprint planning.
+
+Technical Skills
+
+Languages: Python, Java, JavaScript (React/Node.js), Go, SQL
+
+Frameworks: Django, Flask, Spring Boot, React, Node.js
+
+DevOps Tools: Docker, Kubernetes, Jenkins, Terraform, CircleCI
+
+Databases: PostgreSQL, MySQL, MongoDB, Redis, BigQuery
+
+Cloud: AWS, GCP, Azure
+
+Other: REST APIs, GraphQL, CI/CD, Microservices Architecture, Agile/Scrum, Unit & Integration Testing
+
+Soft Skills
+
+Critical thinking and problem-solving
+
+Effective team communication
+
+Mentorship and leadership
+
+Adaptability to emerging technologies
+
+Strong debugging and performance optimization
+
+Seminars & Training
+
+“Advanced Microservices and Cloud-Native Architecture” – Stanford Professional Education, 2019
+
+“Kubernetes for Production Workloads” – CNCF Workshop, 2020
+
+“Design Patterns and Clean Architecture” – Meta Internal Training, 2021
+
+Attended ReactConf 2022 and AWS re:Invent 2023
+
+References
+
+Available upon request

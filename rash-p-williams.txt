@@ -1,0 +1,47 @@
+Name: Rash P. Williams
+Address: 415 Maple Street, Denver, CO 80203, USA
+Date of Birth: February 28, 1991
+Phone: +1 (303) 555-7765
+Email: ryan.williams.dev@gmail.com
+
+LinkedIn: linkedin.com/in/ryanwilliams
+GitHub: github.com/ryanw-dev
+
+Career Objective
+DevOps-focused software engineer with 6 years of experience building automated pipelines and scalable cloud systems. Expert in CI/CD, containerization, and infrastructure-as-code.
+
+Academic Background
+Bachelor of Science in Computer Engineering
+Colorado School of Mines, Golden, CO
+2009 – 2013
+
+Professional Experience
+DevOps Engineer – Slack, Denver, CO (2018–Present)
+
+Managed Kubernetes clusters and CI/CD pipelines for production services.
+
+Automated deployment processes using Terraform and Jenkins.
+
+Implemented monitoring and logging solutions to reduce incidents.
+
+Software Engineer – Splunk, Denver, CO (2013–2018)
+
+Developed backend APIs and scripts for data processing pipelines.
+
+Improved system reliability by implementing automated testing and alerts.
+
+Technical Skills
+Languages: Python, Go, Bash
+Frameworks/Tools: Docker, Kubernetes, Terraform, Jenkins
+Databases: PostgreSQL, Elasticsearch
+Cloud: AWS, GCP, Azure
+
+Soft Skills
+Leadership, problem-solving, automation mindset, teamwork
+
+Seminars & Training
+“Kubernetes in Production” – CNCF Workshop, 2020
+“Terraform Advanced” – HashiCorp Training, 2019
+
+References
+Available upon request

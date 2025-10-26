@@ -1,0 +1,85 @@
+*Personal Information
+Name: Emily S. Thompson
+Address: 2484 Fairmont Drive, Portland, OR 97205, USA
+Date of Birth: November 11, 1993
+Phone: +1 (971) 527‑3364
+Email: emily.thompson.dev@gmail.com
+LinkedIn: linkedin.com/in/emilysthompson
+GitHub: github.com/esthompson93
+
+Career Objective
+Passionate and detail-oriented software engineer with over 6 years of experience in full-stack development, RESTful API design, and cloud-native applications. Dedicated to delivering scalable and maintainable code with a strong emphasis on system reliability and cross-team collaboration. Seeking opportunities to contribute innovative solutions in cloud infrastructure and data-driven systems.
+
+Academic Background
+
+Master of Science in Computer Engineering, Oregon State University (2015 – 2017)
+Thesis: “Machine Learning Integration in IoT Systems for Predictive Maintenance.”
+
+Bachelor of Science in Computer Science, University of Washington (2011 – 2015)
+Graduated with Honors.
+
+Professional Experience
+
+Software Engineer III
+Microsoft Corporation, Redmond, WA
+March 2021 – Present
+
+Led development of scalable microservices for Azure’s resource provisioning platform using C# and .NET Core.
+
+Implemented new telemetry dashboards with Azure Monitor, reducing incident response times by 25%.
+
+Collaborated with product teams to automate infrastructure setup through Terraform and CI/CD pipelines.
+
+Designed reusable code libraries shared across 6 product teams, improving development efficiency.
+
+Full Stack Developer
+Expedia Group, Seattle, WA
+July 2017 – February 2021
+
+Built high-traffic web applications using React, Node.js, and Express.js for hotel booking and user management.
+
+Developed API endpoints that supported over 2 million daily requests with 99.9% uptime.
+
+Refactored legacy SQL queries to improve data retrieval performance by 33%.
+
+Participated in Agile sprints, performing code reviews and mentoring new hires.
+
+Technical Skills
+Languages: C#, Python, JavaScript, TypeScript, SQL
+Frameworks: .NET Core, React, Node.js, Express.js
+Databases: MySQL, PostgreSQL, MongoDB
+Cloud Platforms: Azure, AWS
+DevOps Tools: Docker, Jenkins, Terraform, GitHub Actions
+Concepts: REST APIs, Distributed Systems, Continuous Integration/Delivery, Microservices
+
+Soft Skills
+Leadership, Problem-Solving, Time Management, Collaboration, Communication, Analytical Thinking
+
+Seminars & Training
+
+Microsoft DevOps Summit – 2024
+
+Advanced Cloud Security Engineering (Pluralsight) – 2023
+
+React 18 and Modern Frontend Workshop – 2022
+
+Azure Certified Developer Training – 2021
+
+DevConf Conference on Modern Microservices – 2020
+
+Projects
+
+SmartPulse Dashboard: Developed a real-time monitoring dashboard for IoT devices using React and WebSocket APIs.
+
+DataSync Scheduler: Created a serverless data-transfer system on AWS Lambda, reducing manual sync tasks by 80%.
+
+Awards & Certifications
+
+Microsoft “Excellence in Engineering” Award – 2023
+
+Certified Azure Developer – Microsoft, 2021
+
+AWS Solutions Architect Associate – 2020
+
+References
+Available upon request.*

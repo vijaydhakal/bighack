@@ -1,0 +1,46 @@
+Personal Information
+Name: Olivia M. Bennett
+Address: 77 Ocean Drive, Miami, FL 33139, USA
+Date of Birth: July 11, 1993
+Phone: +1 (305) 555-8882
+Email: olivia.bennett.dev@gmail.com
+
+LinkedIn: linkedin.com/in/oliviambennett
+GitHub: github.com/oliviamb-dev
+
+Career Objective
+Front-end engineer with 5 years of experience in React, Angular, and web performance optimization. Dedicated to building responsive, accessible, and visually appealing interfaces.
+
+Academic Background
+Bachelor of Science in Computer Science
+University of Miami, Miami, FL
+2011 – 2015
+
+Professional Experience
+Front-End Developer – Adobe, San Jose, CA (2019–Present)
+
+Designed and implemented web applications in React/TypeScript.
+
+Reduced frontend bundle size by 30% and improved performance scores.
+
+UI Engineer – Shopify, Miami, FL (2015–2019)
+
+Built responsive e-commerce components using Angular and JavaScript.
+
+Collaborated with designers to ensure pixel-perfect designs and accessibility compliance.
+
+Technical Skills
+Languages: JavaScript, TypeScript, HTML, CSS
+Frameworks: React, Angular, Vue.js
+Tools: Webpack, Babel, Git, Cypress
+Cloud: AWS
+
+Soft Skills
+Creativity, collaboration, attention to detail, problem-solving
+
+Seminars & Training
+“Advanced React Patterns” – ReactConf 2022
+“Web Performance Optimization” – Google Developers Workshop, 2021
+
+References
+Available upon request

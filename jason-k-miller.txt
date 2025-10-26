@@ -1,0 +1,53 @@
+Personal Information
+Name: Jason K. Miller
+Address: 310 Cedar Lane, Austin, TX 78701, USA
+Date of Birth: October 3, 1989
+Phone: +1 (512) 555-4312
+Email: jason.miller.dev@gmail.com
+
+LinkedIn: linkedin.com/in/jasonkmiller
+GitHub: github.com/jkmiller
+
+Career Objective
+Full-stack engineer with 8 years of experience in Python, Django, and React. Experienced in building scalable SaaS applications and leading cross-functional development teams.
+
+Academic Background
+Master of Science in Computer Science
+University of Texas at Austin, TX
+2011 – 2013
+
+Bachelor of Science in Information Technology
+Texas A&M University, College Station, TX
+2007 – 2011
+
+Professional Experience
+Lead Software Engineer – Dropbox, Austin, TX (2017–Present)
+
+Led a team of 6 engineers developing SaaS collaboration tools.
+
+Migrated monolithic systems to microservices architecture.
+
+Enhanced system performance by 40% through query optimization and caching.
+
+Software Engineer – Atlassian, Austin, TX (2013–2017)
+
+Built backend APIs and frontend dashboards in Python/Django and React.
+
+Implemented CI/CD pipelines to streamline releases.
+
+Technical Skills
+Languages: Python, JavaScript, SQL, Go
+Frameworks: Django, Flask, React, Node.js
+DevOps: Docker, Kubernetes, Jenkins
+Databases: PostgreSQL, MongoDB, Redis
+Cloud: AWS, GCP
+
+Soft Skills
+Leadership, communication, mentorship, problem-solving
+
+Seminars & Training
+“Scaling Microservices in the Cloud” – AWS re:Invent 2022
+“Advanced Python Performance” – PyCon US 2021
+
+References
+Available upon request
